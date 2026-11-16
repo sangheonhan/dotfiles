@@ -102,5 +102,10 @@ let g:ctrlp_map='<c-p>'
 let g:ctrlp_cmd='CtrlP'
 let g:ctrlp_working_path_mode='ra'
 
+" ALE
+let g:ale_linters = {
+\   'markdown': ['markdownlint-cli2'],
+\}
+
 " Search in all subdirectories.
 set path+=**
